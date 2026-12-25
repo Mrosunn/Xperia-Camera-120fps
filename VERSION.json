@@ -1,0 +1,14 @@
+{
+  "android": 13,
+  "assets": {
+    "SHA256SUMS": "7fb96dbdeea0ae93525c10bb1629ef1ffd15834f99e32fd844d4772e5470be04",
+    "Xperia-Camera-120fps-0.1.1-kit.zip": "851b0a262cb02b4e292cd976354fc2ed9e2e48560f8665716eb83fb4f88041c0",
+    "assemble.py": "6e7278939744e50ccfbd3313f876878d3c2e7a43c12499b1c8dcabcfc71c3d57"
+  },
+  "author": "MroSung",
+  "device": "XQ-BC72",
+  "firmware": "61.2.G.0.72A",
+  "package_id": "xperia_iii_cinema120",
+  "project": "Xperia-Camera-120fps",
+  "version": "0.1.1"
+}

@@ -1,0 +1,27 @@
+{
+  "local": [
+    {
+      "level": 6,
+      "method": 8,
+      "name": "hfr.dat",
+      "payload": "83426369c8a2d9e7f617018906f0c49252fc869c942e85b4ffe95409af1e0876",
+      "sha256": "007e87d5c4328869cbcd15edd696a079ffa26aae6e9571c4e44edaffcfb0ba55"
+    },
+    {
+      "level": 6,
+      "method": 8,
+      "name": "hfr.dat.cam",
+      "payload": "2d141cad7520a7baf30991564de74f68a9db3346b5dd532e369d5ef88b2f8078",
+      "sha256": "0b1a70b636705be77cb47db3425ebe8f62b0694641aa0fabb6cc0852a8d27003"
+    },
+    {
+      "level": 6,
+      "method": 8,
+      "name": "hfr.dat.stream",
+      "payload": "293b3c230fa1bebfd910fa0ca983eb3bf6391ab1c19e74274862c8dbd4e31e0c",
+      "sha256": "4be868e755914bea4fe160c9d0e53a33271c4b624cd3297198a93c86eed96f86"
+    }
+  ],
+  "name": "Xperia-III-Cinema120-0.1.1.zip",
+  "sha256": "822ba2be0839b4f4e6bb83f29def28bf6b79ccab94a4c618cef5f05048282754"
+}
